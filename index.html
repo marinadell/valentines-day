@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Valentine's Day Card</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="top">
+        <h1 class="title">A Valentine for Tyler</h1>
+        <p class="subtitle">Click the card to open it</p>
+      </header>
+
+      <section class="card-wrap" aria-label="Valentine card section">
+        <div
+          id="card"
+          class="card"
+          role="button"
+          tabindex="0"
+          aria-expanded="false"
+          aria-label="Open the card"
+        >
+
+          <span class="card__panel card__front" aria-hidden="true">
+            <span class="front__badge">Tap to open</span>
+            <span class="front__heart" aria-hidden="true">♥</span>
+            <span class="front__note">For Tyler</span>
+          </span>
+
+          <span class="card__panel card__inside">
+            <div class="inside__content">
+              <div id="slides" class="slides" data-active="question">
+                <section id="slideQuestion" class="slide slide--active" data-slide="question">
+                  <p class="inside__question">Tyler will you be my Valentine?</p>
+
+                  <div id="buttons" class="inside__buttons" aria-label="Response buttons">
+                    <button id="yesBtn" class="btn btn--yes" type="button">Yes</button>
+                    <button id="noBtn" class="btn btn--no" type="button">No</button>
+                  </div>
+
+                  <figure id="photoFigure" class="inside__photo" aria-label="Photo">
+                    <img
+                      src="assets/image.png"
+                      alt="A photo for Tyler"
+                      onerror="this.closest('figure').classList.add('is-missing')"
+                    />
+                    <figcaption class="inside__caption">
+                      Add your image at <code>assets/image.png</code>
+                    </figcaption>
+                  </figure>
+                </section>
+
+                <section id="slideGif" class="slide" data-slide="gif" aria-label="Celebration">
+                  <p class="result__text">Yay!!</p>
+                  <div class="result__gifWrap">
+                    <div class="result__embed" aria-label="Celebration gif">
+                      <iframe
+                        src="https://giphy.com/embed/13hxeOYjoTWtK8"
+                        title="Celebration gif"
+                        frameborder="0"
+                        allowfullscreen
+                      ></iframe>
+                    </div>
+                  </div>
+                  <p class="result__note">You made my day 💗</p>
+                </section>
+              </div>
+            </div>
+          </span>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <small>Made with ♥</small>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
